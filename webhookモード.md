@@ -6,3 +6,7 @@ Slack/Discord互換のwebhookを提供。
 1. `bundle exec rake server:hooks` を実行し、webhookのURLを確認。
 1. `bundle exec rake server:start` を実行し、デーモン起動。
 1. あなたのアプリから、 `/webhook/v1.0/toot/hoge` （確認したURL）へPOST。
+
+- [[webhookモードの設定項目]]
+- [[webhookの操作]]
+- [[API]]
