@@ -1,0 +1,67 @@
+## 設定例
+
+```
+root_url: https://mstdn.example.com/
+salt: 群れをなして襲い掛かってくるつかみ男たち
+entries:
+  - webhook: true
+    mastodon:
+      url: https://mstdn.example.com
+      token: hogehoge
+  - webhook: true
+    mastodon:
+      url: https://another.mstdn.example.com
+      token: hogehoge
+  - webhook: true
+    mastodon:
+      url: https://another.mstdn.example.com
+      token: hogehoge
+    visibility: unlisted
+slack:
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
+    - https://mstdn.b-shock.org/webhook/v1.0/toot/xxxxx
+```
+
+## 要素の説明
+
+以下、YPath表記。
+
+### /root_url
+
+`bundle exec rake server:hooks` を実行した時に、このURLがベースとなる。  
+省略した場合は、設置環境から自動的に生成される。
+
+### /salt
+
+webhookのURLを決定する際に、ソルトとして使用される。省略可能だが非推奨。  
+省略した場合はlocal.yaml全体がソルトとして使われ、local.yamlを少しでも
+書き換えたら、その度にwebhookのURLが変更されるモードになる。  
+ソルトは、パスワード同様の厳重な管理を！
+
+### /entries/*/webhook
+
+サーバモードのためのエントリーである場合は、必ず `true` 。
+
+### /entries/*/mastodon/url
+
+トゥート先MastodonインスタンスのルートURL。
+
+### /entries/*/mastodon/token
+
+Mastodonの設定画面「開発」で作成できる __アクセストークン__ をコピペ。  
+また、アクセス権は __write__ 以外は不要。
+
+### /entries/*/visibility
+
+トゥートの「投稿のプライバシー」を指定。
+- `direct` ダイレクト
+- `private` 非公開
+- `unlisted` 未収載
+- `public` 公開（デフォルト）
+
+### /slack/hooks/*
+
+例外発生時の通知先。  
+Slackのwebhookと互換性のあるURLを列挙。（省略可）
