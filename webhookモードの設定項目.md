@@ -58,7 +58,7 @@ webhookモードの場合、アクセス権は `write:statuses` を設定。（�
 
 トゥートの「投稿のプライバシー」を指定。
 - `direct` ダイレクト
-- `private` 非公開
+- `private` フォロワー限定
 - `unlisted` 未収載
 - `public` 公開（デフォルト）
 
