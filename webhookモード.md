@@ -8,5 +8,5 @@ Slack/Discord互換のwebhookを提供。
 1. あなたのアプリから、 `/webhook/v1.0/toot/hoge` （確認したURL）へPOST。
 
 - [[webhookモードの設定項目]]
-- [[webhookの操作]]
+- [[webhookモードの操作]]
 - [[API]]
