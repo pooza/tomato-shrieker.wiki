@@ -31,12 +31,12 @@ slack:
 ### /root_url
 
 `bundle exec rake server:hooks` を実行した時に、このURLがベースとなる。  
-省略した場合は、設置環境から自動的に生成される。
+省略した場合は設置環境から自動的に生成されるが、あまりあてにならないので明示的な指定を推奨。
 
 ### /salt
 
 webhookのURLを決定する際に、ソルトとして使用される。省略可能だが非推奨。  
-省略した場合はlocal.yaml全体がソルトとして使われ、local.yamlを少しでも
+省略した場合はlocal.yaml全体がソルトとして使われ、[[設定ファイル]]を少しでも
 書き換えたら、その度にwebhookのURLが変更されるモードになる。  
 __ソルトは、パスワード同様の厳重な管理を！__
 
@@ -50,7 +50,7 @@ __ソルトは、パスワード同様の厳重な管理を！__
 
 ### /entries/*/mastodon/token
 
-ユーザー設定→開発（ `/settings/applications` ）で作成できる。
+ユーザー設定→開発（ `/settings/applications` ）で作成できる。  
 webhookモードの場合、アクセス権は `write:statuses` を設定。（単に `write` でも可）
 
 ### /entries/*/visibility
