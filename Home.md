@@ -5,7 +5,9 @@ Mastodonむけ、トゥート支援ツール。
 - RSS/Atomフィードの新着エントリーをトゥートする。
 - Slack/Discord互換のwebhookを提供。
 
-## ■宣伝
+詳細は[wiki](https://github.com/pooza/tomato-toot/wiki)にて。
+
+## 宣伝
 
 - 中の人は普段、個人インスタンス「[美食丼](https://mstdn.b-shock.org/)」か、
 プリキュア専用インスタンス「[キュアスタ！](https://precure.ml/)」に居ます。
