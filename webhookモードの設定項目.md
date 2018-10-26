@@ -50,8 +50,8 @@ __ソルトは、パスワード同様の厳重な管理を！__
 
 ### /entries/*/mastodon/token
 
-Mastodonの設定画面「開発」で作成できる __アクセストークン__ をコピペ。  
-また、アクセス権は __write__ 以外は不要。
+ユーザー設定→開発（ `/settings/applications` ）で作成できる。
+webhookモードの場合、アクセス権は `write:statuses` を設定。（単に `write` でも可）
 
 ### /entries/*/visibility
 
