@@ -1,6 +1,6 @@
 ### bundle exec rake server:hooks
 
-全てのwebhookのURLを表示する。local.yamlの `/root_url` や `/salt` が影響。  
+全てのwebhookのURLを表示する。[[設定ファイル]]の `/root_url` や `/salt` が影響。  
 URLを知られてしまったら、誰でもトゥートが行える。__パスワード同様の厳重な管理を！__  
 
 ### bundle exec rake server:start
