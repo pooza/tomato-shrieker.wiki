@@ -2,10 +2,10 @@
 
 Mastodonむけ、トゥート支援ツール。
 
-- RSS/Atomフィードの新着エントリーをトゥートする。
-- Slack/Discord互換のwebhookを提供。
+## tomato-tootにできること
 
-詳細は[wiki](https://github.com/pooza/tomato-toot/wiki)にて。
+- RSS/Atomフィードの新着エントリーをトゥートする。（[[スタンドアロンモード]]）
+- Slack/Discord互換のwebhookを提供。（[[webhookモード]]）
 
 ## 宣伝
 
