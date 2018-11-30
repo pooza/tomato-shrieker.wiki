@@ -8,6 +8,10 @@ entries:
     mastodon:
       url: https://mstdn.example.com
       token: hogehoge
+    toot:
+      tags:
+        - tag
+        - 日本語のタグ
   - webhook: true
     mastodon:
       url: https://another.mstdn.example.com
@@ -61,6 +65,10 @@ webhookモードの場合、アクセス権は `write:statuses` を設定。（�
 - `private` フォロワー限定
 - `unlisted` 未収載
 - `public` 公開（デフォルト）
+
+### /entries/*/toot/tags
+
+トゥートにハッシュタグを加えるときに、ハッシュタグの配列を指定。省略可。
 
 ### /slack/hooks/*
 
