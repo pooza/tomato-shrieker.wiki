@@ -4,7 +4,8 @@ Mastodonむけ、トゥート支援ツール。
 
 ## できること
 - RSS/Atomフィードを読み込み、新着エントリーをトゥートする。
-- __Webhookモードは2.3にて廃止__。今後は拙作[mulukhiya-toot-proxy](/pooza/mulukhiya-toot-proxy)（通称モロヘイヤ）をご利用ください。
+- __Webhookモードは2.3にて廃止__。
+  今後は拙作[mulukhiya-toot-proxy](/pooza/mulukhiya-toot-proxy)（通称モロヘイヤ）をご利用ください。
 - [[利用事例]]
 
 ## Index
