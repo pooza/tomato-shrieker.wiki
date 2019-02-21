@@ -8,6 +8,9 @@ Mastodonむけ、トゥート支援ツール。
   今後は拙作[mulukhiya-toot-proxy](/pooza/mulukhiya-toot-proxy)（通称モロヘイヤ）をご利用ください。
 - [[利用事例]]
 
+3.0にて、WebUIの提供を予定。  
+現行機能に加え予約投稿に対応し、これらの設定を行える様に。
+
 ## Index
 - [[動作環境]]
 - [[設置の手順]]
