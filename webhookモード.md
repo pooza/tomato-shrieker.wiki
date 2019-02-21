@@ -1,1 +1,1 @@
-廃止しました。
+- Webhookモードは2.3にて廃止。今後は拙作[mulukhiya-toot-proxy](/pooza/mulukhiya-toot-proxy)をご利用ください。
