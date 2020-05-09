@@ -11,6 +11,7 @@ MastodonやSlack互換webhookに投稿するツール。
 - 予約投稿
   - Mastodonの予約投稿APIは、制約が多いので使わない。
 - WebUIによる設定画面
+
 3.0.x系は、これらを実現する為のバージョンという位置づけ。
 
 ## Index
