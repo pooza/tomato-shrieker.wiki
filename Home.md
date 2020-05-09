@@ -1,15 +1,16 @@
 # tomato-toot
 
-Mastodonむけ、トゥート支援ツール。  
+MastodonやSlack互換webhookに投稿するツール。
 
 ## できること
-- RSS/Atomフィードを読み込み、新着エントリをトゥートする。
-- __webhookモードは2.3にて廃止__。  
-  今後は拙作[mulukhiya-toot-proxy](/pooza/mulukhiya-toot-proxy)（通称モロヘイヤ）をご利用ください。
+- RSS/Atomフィードから新着記事を取得。コマンドの実行結果（標準出力）を取得。
+- Mastodonへトゥート。Slack互換webhookに投稿。
 - [[利用事例]]
 
-3.0にて、WebUIの提供を予定。  
-現行機能に加え予約トゥート（定時トゥート含む）に対応し、これらの設定をWebUIから行える様に。
+## 近々実現したいこと
+- 予約投稿
+- WebUIによる設定画面
+3.0.x系は、これらを実現する為のバージョンという位置づけ。
 
 ## Index
 - [[動作環境]]
