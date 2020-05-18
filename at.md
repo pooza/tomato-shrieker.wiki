@@ -5,7 +5,7 @@
 
 ## 設定項目
 
-### /sources/*/at
+### /sources/\*/at
 - ソースの解釈を行う時刻。サーバのローカルタイムで。
 - 指定方法は、[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。
 - `post_at` でも可。
