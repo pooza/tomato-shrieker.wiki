@@ -1,31 +1,46 @@
 以下、主要な操作のみ。詳細は `bundle exec rake -T` 実行のこと。
 
-## bundle exec rake start
-- スケジューラデーモンに対する、起動。
+## スケジューラデーモンモード
 
-## bundle exec rake stop
-- スケジューラデーモンに対する、終了。
+[[スケジューラデーモンモード]] で使用する。
 
-## bundle exec rake restart
-- スケジューラデーモンに対する、再起動。
+### 起動
+- `bundle exec rake start`
 
-## bundle exec rake crawl
+### 終了
+- `bundle exec rake stop`
 
-- `bin/crawl.rb` を実行し、登録したフィードのクロールと新着エントリのトゥートを行う。
+### 再起動
+- `bundle exec rake restart`
+- 起動してない状態からの起動も、これを使えばよい。
 
-## bundle exec rake touch
+## クラシックモード
 
-- `bin/crawl.rb --silence` を実行。登録したフィードのクロール後、タイムスタンプの更新のみを行う。
+[[クラシックモード]] で使用する。
 
-## bundle exec rake clean
+### クロール
+- `bundle exec rake crawl`
+- [[crawl.rbコマンド]]を実行し、登録された全てのソースを同時に解釈。
+- [[フィードソース]]に対しては、登録したフィードのクロールと新着エントリの投稿を行う。
+- 実行タイミングについての設定は無視する。
 
+### タッチ
+- `bundle exec rake touch`
+- [[crawl.rbコマンド]]を`--silent`オプションと共に実行。
+- [[フィードソース]]に対しては、登録したフィードのクロール後、タイムスタンプの更新のみを行う。
+- [[テキストソース]]や[[コマンドソース]]に対しては何も行わない。
+- 実行タイミングについての設定は無視する。
+
+## 管理
+
+### 過去記事削除
+- `bundle exec rake clean`
 - 過去記事を削除。
-- 直後に `bundle exec rake touch` の実行を推奨。
+- 直後にタッチの実行を推奨。
 
-## bundle exec rake migrate
+### マイグレーション
+- `bundle exec rake migrate`
+- DBのマイグレーションを行う。tomato-toot事態のアップデート時に実行。
 
-- DBのマイグレーションを行う。アップデート時に実行。
-
-## bundle exec rake test
-
-- テストを実行。
+### テスト
+- `bundle exec rake test`
