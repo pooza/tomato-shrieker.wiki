@@ -5,7 +5,7 @@
 ## Slack互換webhookの例
 - Slack
 - Discord
-  - Discordネイティブのwebhookの末尾に `/slack` を加える。
+  - Discordのネイティブwebhookをまず作成し、末尾に `/slack` を加える。
 - [モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされた、MastodonやMisskey。
 
 ## 設定項目
