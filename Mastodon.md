@@ -4,10 +4,10 @@
 
 ## 設定項目
 
-### /sources/*/mastodon/url
+### /sources/\*/mastodon/url
 - MastodonのURLを指定。
 
-### /sources/*/mastodon/token
+### /sources/\*/mastodon/token
 - Mastodonのアクセストークンを指定。
 - トークンに付与する権限は、`wtite`又は、`write:statuses`と`write:media`
 
