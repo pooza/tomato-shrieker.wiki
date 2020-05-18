@@ -9,7 +9,9 @@
 
 ### /sources/\*/mastodon/token
 - Mastodonのアクセストークンを指定。
-- トークンに付与する権限は、`wtite`又は、`write:statuses`と`write:media`
+- トークンに付与する必要がある権限は、 `write:statuses` 。
+- 必要に応じて、 `write:media` 。
+- ざっくりと `wtite` でも可。
 
 ### /sources/\*/visibility
 
