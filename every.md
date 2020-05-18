@@ -16,8 +16,8 @@
 sources:
   - source:
       text: |
-        夢みたい、恋したい、超めいっぱい。
-        微笑んで、おまじない。
+        こころをこめて
+        わたしは唄おう
     every: 1h
     hooks:
       - https://mstdn.example.com/mulukhiya/webhook/xxxxx
