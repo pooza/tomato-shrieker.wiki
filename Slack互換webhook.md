@@ -17,8 +17,8 @@
 sources:
   - source:
       text: |
-        夢みたい、恋したい、超めいっぱい。
-        微笑んで、おまじない。
+        高くかざしたHOLY SWORD
+        また明日を切り拓いていく
     at: '2020/5/18 18:00'
     hooks:
       - https://mstdn.example.com/mulukhiya/webhook/xxxxx
