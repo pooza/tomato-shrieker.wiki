@@ -5,7 +5,7 @@
   - Slack
   - Discord
     - Discordネイティブのwebhookの末尾に `/slack` を加える。
-  - 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされた、MastodonやMisskey。
+  - [モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされた、MastodonやMisskey。
 
 ## 設定項目
 
