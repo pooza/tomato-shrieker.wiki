@@ -7,7 +7,7 @@
 
 ### /sources/\*/cron
 - 実行の周期。
-- `0 6 * * *` 毎日の6:00等。
+- `0 6 * * *` （毎日の6:00）等。
 - 指定方法は、[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。
 
 ## 設定例
