@@ -27,6 +27,7 @@ sources:
         「叶えたい」より
         「叶える」 私なんだ
     at: '2020/5/18 18:00'
+    visibility: unlisted
     mastodon:
       url: https://mstdn.example.com/
       token: xxxxx
