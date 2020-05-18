@@ -4,6 +4,7 @@
 - 「Slack互換webhook」には、例えば以下が該当。
   - Slack
   - Discord
+    - Discordネイティブのwebhookの末尾に `/slack` を加える。
   - 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)
 
 ## 設定項目
