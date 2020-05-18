@@ -9,7 +9,7 @@
 
 ## 設定項目
 
-### /sources/*/hooks
+### /sources/\*/hooks
 - webhookのURLを配列で指定。
 
 ## 設定例
