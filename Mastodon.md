@@ -24,8 +24,8 @@
 sources:
   - source:
       text: |
-        夢みたい、恋したい、超めいっぱい。
-        微笑んで、おまじない。
+        「叶えたい」より
+        「叶える」 私なんだ
     at: '2020/5/18 18:00'
     mastodon:
       url: https://mstdn.example.com/
