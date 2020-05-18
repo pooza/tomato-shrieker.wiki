@@ -35,9 +35,6 @@ __現在、更新中です。__
 - [[every]] 定期的
 - [[cron]] cron形式
 
-[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。  
-Mastodonの予約投稿機能は使用していない。
-
 ### 投稿先
 
 - [[Mastodon]]
