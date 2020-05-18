@@ -1,0 +1,25 @@
+## 概要
+
+- Mastodonにてトゥートを行う。
+
+## 設定項目
+
+### /sources/*/mastodon/url
+- MastodonのURLを指定。
+
+### /sources/*/mastodon/token
+- Mastodonのアクセストークンを指定。
+- トークンに付与する権限は、`wtite`又は、`write:statuses`と`write:media`
+
+## 設定例
+```
+sources:
+  - source:
+      text: |
+        夢みたい、恋したい、超めいっぱい。
+        微笑んで、おまじない。
+    at: '2020/5/18 18:00'
+    mastodon:
+      url: https://mstdn.example.com/
+      token: xxxxx
+```
