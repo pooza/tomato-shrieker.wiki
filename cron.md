@@ -15,8 +15,8 @@
 sources:
   - source:
       text: |
-        夢みたい、恋したい、超めいっぱい。
-        微笑んで、おまじない。
+        新しい朝がきた
+        希望の麻田飴
     cron: '0 6 * * *'
     hooks:
       - https://mstdn.example.com/mulukhiya/webhook/xxxxx
