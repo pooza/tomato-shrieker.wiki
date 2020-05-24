@@ -5,13 +5,19 @@
 [[スケジューラデーモンモード]] で使用する。
 
 ### 起動
-- `bundle exec rake start`
+```
+bundle exec rake start
+```
 
 ### 終了
-- `bundle exec rake stop`
+```
+bundle exec rake stop
+```
 
 ### 再起動
-- `bundle exec rake restart`
+```
+bundle exec rake restart
+```
 - 起動してない状態からの起動も、これを使えばよい。
 
 ## クラシックモードむけ
@@ -19,13 +25,17 @@
 [[クラシックモード]] で使用する。
 
 ### クロール
-- `bundle exec rake crawl`
+```
+bundle exec rake crawl
+```
 - [[crawl.rbコマンド]]を実行し、登録された全てのソースを同時に解釈。
 - [[フィードソース]]に対しては、登録したフィードのクロールと新着エントリの投稿を行う。
 - 実行タイミングについての設定（[[at]],[[every]],[[cron]]）は無視する。
 
-### タッチ
-- `bundle exec rake touch`
+### 日付のみ更新（touch）
+```
+bundle exec rake touch
+```
 - [[crawl.rbコマンド]]を`--silent`オプションと共に実行。
 - [[フィードソース]]に対しては、登録したフィードのクロール後、タイムスタンプの更新のみを行う。
 - [[テキストソース]]や[[コマンドソース]]に対しては何も行わない。
@@ -34,13 +44,19 @@
 ## 管理
 
 ### 過去記事削除
-- `bundle exec rake clean`
+```
+bundle exec rake clean
+```
 - 過去記事を削除。
 - 直後にタッチの実行を推奨。
 
 ### マイグレーション
-- `bundle exec rake migrate`
+```
+bundle exec rake migrate
+```
 - DBのマイグレーションを行う。tomato-toot自体のアップデート時に実行。
 
 ### テスト
-- `bundle exec rake test`
+```
+bundle exec rake test
+```
