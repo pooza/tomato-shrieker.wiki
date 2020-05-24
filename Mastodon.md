@@ -5,13 +5,13 @@
 ## 設定項目
 
 ### /sources/\*/mastodon/url
-- MastodonのURLを指定。
+- MastodonのルートURLを指定。
 
 ### /sources/\*/mastodon/token
 - Mastodonのアクセストークンを指定。
   - トークンに付与する必要がある権限は、 `write:statuses` 。
-  - 必要に応じて、 `write:media` も。
-  - ざっくりと `wtite` でも可。
+  - 画像のアップロードを行う場合は、 `write:media` も。
+  - 細かい指定はせずに、ざっくりと `wtite` でも可。
 
 ### /sources/\*/visibility
 
