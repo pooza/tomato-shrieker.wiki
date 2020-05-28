@@ -21,6 +21,11 @@
 - `unlisted` 未収載
 - `public` 公開（デフォルト）
 
+### /sources/\*/mulukhiya/enable
+
+- トゥート先サーバに拙作[モロヘイヤ](/pooza/mulukhiya-toot-proxy)がインストールされている場合、 `true` ならばそれを利用する様に。  
+- デフォルトは `true` 、あえてモロヘイヤを通さない様にするなら `false` に変更。
+
 ## 設定例
 ```
 sources:
