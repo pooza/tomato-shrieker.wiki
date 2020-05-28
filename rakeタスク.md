@@ -48,7 +48,7 @@ bundle exec rake touch
 bundle exec rake clean
 ```
 - 過去記事を削除。
-- 直後にタッチの実行を推奨。
+- 直後にtouchの実行を推奨。
 
 ### マイグレーション
 ```
