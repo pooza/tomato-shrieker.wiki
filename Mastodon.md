@@ -13,14 +13,6 @@
   - 画像のアップロードを行う場合は、 `write:media` も。
   - 細かい指定はせずに、ざっくりと `wtite` でも可。
 
-### /sources/\*/visibility
-
-トゥートの「投稿のプライバシー」を指定。デフォルトは`public`。
-- `direct` ダイレクト
-- `private` フォロワー限定
-- `unlisted` 未収載
-- `public` 公開（デフォルト）
-
 ### /sources/\*/mulukhiya/enable
 
 - トゥート先サーバに拙作[モロヘイヤ](/pooza/mulukhiya-toot-proxy)がインストールされている場合、 `true` ならばそれを利用する様に。  
