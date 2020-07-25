@@ -1,6 +1,7 @@
 ## 概要
 
-- Mastodonにてトゥートを行う。
+- Mastodon APIにてトゥートを行う。
+- Pleroma等、互換APIをもつサービスも含む。
 
 ## 設定項目
 
