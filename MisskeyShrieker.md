@@ -1,0 +1,34 @@
+## 概要
+
+- Misskey APIにてノート投稿を行う。
+
+## 設定項目
+
+### /sources/\*/dest/misskey/url
+- Misskey（又は互換インスタンス）のルートURLを指定。
+
+### /sources/\*/dest/misskey/token
+- Misskeyのアクセストークンを指定。
+  - トークンに付与する必要がある権限は、 `write:notes` 。
+  - 画像のアップロードを行う場合は、 `write:drive` も。
+
+### /sources/\*/dest/mulukhiya/enable
+
+- トゥート先サーバに拙作[モロヘイヤ](/pooza/mulukhiya-toot-proxy)がインストールされている場合、 `true` ならばそれを利用する様に。  
+- デフォルトは `true` 、あえてモロヘイヤを通さない様にするなら `false` に変更。
+
+## 設定例
+```
+sources:
+  - source:
+      text: |
+        「叶えたい」より
+        「叶える」 私なんだ
+    schedule:
+      at: '2020/5/18 18:00'
+    dest:
+      visibility: unlisted
+      misskey:
+        url: https://mstdn.example.com/
+        token: xxxxx
+```

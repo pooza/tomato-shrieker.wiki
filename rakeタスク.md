@@ -54,7 +54,7 @@ bundle exec rake clean
 ```
 bundle exec rake migrate
 ```
-- DBのマイグレーションを行う。tomato-toot自体のアップデート時に実行。
+- DBのマイグレーションを行う。tomato-shrieker自体のアップデート時に実行。
 
 ### テスト
 ```

@@ -1,4 +1,4 @@
-# tomato-toot
+# tomato-shrieker
 
 ## セットアップ
 
@@ -32,8 +32,9 @@
 
 ### 投稿先
 
-- [[Mastodon]]
-- [[Slack互換webhook]]
+- [[MastodonShrieker]]
+- [[MisskeyShrieker]]
+- [[WebhookShrieker]]
 
 ### その他
 - [[ハッシュタグ]]

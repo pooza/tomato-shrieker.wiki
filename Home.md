@@ -1,4 +1,4 @@
-# tomato-toot
+# tomato-shrieker
 
 ボット作成支援ツール。  
 
@@ -34,8 +34,9 @@
 
 ### 投稿先
 
-- [[Mastodon]]
-- [[Slack互換webhook]]
+- [[MastodonShrieker]] Mastodon API
+- [[MisskeyShrieker]] Misskey API
+- [[WebhookShrieker]] Slack互換webhook
 
 ### その他
 - [[ハッシュタグ]]
