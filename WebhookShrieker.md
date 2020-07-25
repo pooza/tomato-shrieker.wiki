@@ -6,7 +6,7 @@
 - Slack
 - Discord
   - Discordのネイティブwebhookをまず作成し、末尾に `/slack` を加える。
-- [モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされたFediverseインスタンス。
+- 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされたFediverseインスタンス。
 
 ## 設定項目
 
