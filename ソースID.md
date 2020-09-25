@@ -15,12 +15,13 @@ sources:
       text: |
         こういうこともあろうかと、ちゃんと勉強してきたの。
         お茶わんは、回すの！
-    at: '2020/5/18 18:00'
-    toot:
+    schedule:
+      at: '2020/5/18 18:00'
+    dest:
       tags:
         - tag1
         - 'tag 2'
-    hooks:
-      - https://mstdn.example.com/mulukhiya/webhook/xxxxx
-      - https://discordapp.com/api/webhooks/xxxxx/xxxxx/slack
+      hooks:
+        - https://mstdn.example.com/mulukhiya/webhook/xxxxx
+        - https://discordapp.com/api/webhooks/xxxxx/xxxxx/slack
 ```
