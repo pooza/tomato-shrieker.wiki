@@ -60,7 +60,7 @@ bundle exec rake migrate
 ```
 bundle exec rake config:lint
 ```
-- 設定フィルの[スキーマ](https://github.com/pooza/tomato-shrieker/tree/master/config/schema)との照合を行い、必須項目や型を調べる。
+- 設定ファイルの[スキーマ](https://github.com/pooza/tomato-shrieker/tree/master/config/schema)との照合を行い、必須項目や型を調べる。
 - 値の妥当性までは確認しておらず、全ての設定ミスが検出できるわけではない。
 
 ### テスト
