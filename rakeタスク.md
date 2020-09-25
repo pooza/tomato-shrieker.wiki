@@ -56,6 +56,11 @@ bundle exec rake migrate
 ```
 - DBのマイグレーションを行う。tomato-shrieker自体のアップデート時に実行。
 
+### 設定ファイルの検証
+```
+bundle exec rake config:lint
+```
+
 ### テスト
 ```
 bundle exec rake test
