@@ -43,12 +43,19 @@ bundle exec rake touch
 
 ## 管理
 
-### 過去記事削除
+### 記事削除
 ```
 bundle exec rake clean
 ```
-- 過去記事を削除。
+- すべての記事を削除。
 - 直後にtouchの実行を推奨。
+
+### 古い記事の削除（パージ）
+```
+bundle exec rake tomato:purge:run
+```
+フィード自体のエントリ数の2倍のエントリをデータベースに残し、それより古いものを削除する。（2倍という乗数は変更可能）  
+実際には削除せず、結果だけ確認したい場合は `tomato:purge:run` ではなく `tomato:purge:dryrun` を実行。
 
 ### マイグレーション
 ```
