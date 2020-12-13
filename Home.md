@@ -36,9 +36,11 @@
 
 - [[MastodonShrieker]] Mastodon API
 - [[MisskeyShrieker]] Misskey API
-- [[WebhookShrieker]] Slack互換webhook
+- [[WebhookShrieker]] Slack Incoming Webhooks互換webhook
+- [[LineShrieker]] LINE API
 
 ### その他
 - [[ソースID]]
 - [[ハッシュタグ]]
 - [[通知]]
+- [[mulukhiya-too-proxy]]
