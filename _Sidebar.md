@@ -35,8 +35,10 @@
 - [[MastodonShrieker]]
 - [[MisskeyShrieker]]
 - [[WebhookShrieker]]
+- [[LineShrieker]]
 
 ### その他
 - [[ソースID]]
 - [[ハッシュタグ]]
 - [[通知]]
+- [[mulukhiya-toot-proxy]]
