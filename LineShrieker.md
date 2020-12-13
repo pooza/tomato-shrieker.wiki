@@ -21,7 +21,7 @@ sources:
     schedule:
       at: '2020/5/18 18:00'
     dest:
-      slack:
+      line:
         user_id: your_user_id
         token: your_token
 ```
