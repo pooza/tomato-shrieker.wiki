@@ -20,7 +20,7 @@
 - デフォルトは `true` 、あえてモロヘイヤを通さない様にするなら `false` に変更。
 
 ## 設定例
-```
+```yaml
 sources:
   - source:
       text: |

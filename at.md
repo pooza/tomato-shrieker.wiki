@@ -10,7 +10,7 @@
 - 指定方法は、[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。
 
 ## 設定例
-```
+```yaml
 sources:
   - source:
       text: |

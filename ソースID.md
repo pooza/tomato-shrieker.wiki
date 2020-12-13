@@ -8,7 +8,7 @@
 - 設定変更を行う度にIDが変わるのが望ましくない場合、明示的な指定を行う。
 
 ## 設定例
-```
+```yaml
 sources:
   - id: good-text
     source:

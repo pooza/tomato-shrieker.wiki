@@ -14,7 +14,7 @@
 - webhookのURLを配列で指定。
 
 ## 設定例
-```
+```yaml
 sources:
   - source:
       text: |
