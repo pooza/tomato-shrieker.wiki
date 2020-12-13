@@ -2,7 +2,7 @@
 
 - Slack Incoming Webooks互換webhookにPOSTを行う。
 
-## Slack Incoming Webooks互換webhookの例
+## 互換性のあるwebhookの例
 - Slack
 - Discord
   - Discordのネイティブwebhookをまず作成し、末尾に `/slack` を加える。
