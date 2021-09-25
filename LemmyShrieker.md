@@ -13,7 +13,7 @@
 
 ### /sources/\*/dest/lemmy/password
 - Lemmyインスタンスのパスワード。
-- tomato-shriekerの設置ディレクトリで[[コマンドラインツール]]`bin/crypt.rb`を使用し、`bin/crypt.rb 'Lemmyのパスワード'`を実行して作成。
+- [[コマンドラインツール]]`crypt.rb`を使用し、`bin/crypt.rb 'Lemmyのパスワード'`を実行して作成。
 
 ### /sources/\*/dest/lemmy/community_id
 - 投稿先のコミュニティID。
