@@ -6,7 +6,7 @@
 ## 設定項目
 
 ### /sources/\*/dest/line/user_id
-- 宛先のユーザーID/グループIDを指定。
+- 宛先のユーザーID / グループIDを指定。
 
 ### /sources/\*/dest/line/token
 - チャンネルアクセストークン（長期）を指定。
