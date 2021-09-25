@@ -9,7 +9,7 @@
 - [[設定ファイル]]
 
 ## 操作
-- [[rakeタスク]]
+- [[rakeタスク]] 更新中
 - WebUI 未実装
 
 ## 設定
@@ -19,6 +19,8 @@
 - [[テキストソース]] 定型文
 - [[コマンドソース]] コマンドの実行結果（標準出力）
 - [[フィードソース]] RSS/Atomフィードの新着エントリー
+- [[Googleニュースソース]] Googleニュースの新着エントリー 更新中
+- [[ツイートタイムラインソース]] Twitterタイムラインへの新着投稿 更新中
 
 ### 投稿できるタイミング
 
@@ -32,6 +34,7 @@
 - [[MisskeyShrieker]] Misskey API
 - [[WebhookShrieker]] Slack Incoming Webhooks互換webhook
 - [[LineShrieker]] LINE API
+- [[LemmyShrieker]] Lemmy API 更新中
 
 ### その他
 - [[ソースID]]
