@@ -32,9 +32,10 @@
 - [[MisskeyShrieker]]
 - [[WebhookShrieker]]
 - [[LineShrieker]]
-- [[LemmyShrieker]] 更新中
+- [[LemmyShrieker]]
 
 ### その他
+- [[暗号化]]
 - [[ソースID]]
 - [[キーワード]]
 - [[ハッシュタグ]]

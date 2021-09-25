@@ -35,9 +35,10 @@
 - [[MisskeyShrieker]] Misskey API
 - [[WebhookShrieker]] Slack Incoming Webhooks互換webhook
 - [[LineShrieker]] LINE API
-- [[LemmyShrieker]] Lemmy API 更新中
+- [[LemmyShrieker]] Lemmy API
 
 ### その他
+- [[暗号化]]
 - [[ソースID]]
 - [[キーワード]]
 - [[ハッシュタグ]]
