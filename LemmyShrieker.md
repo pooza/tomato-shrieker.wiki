@@ -13,7 +13,7 @@
 
 ### /sources/\*/dest/lemmy/password
 - Lemmyインスタンスのパスワード。
-- [[コマンドラインツール]]`crypt.rb`を使用し、`bin/crypt.rb 'Lemmyのパスワード'`を実行して作成。
+- [[コマンドラインツール]]`crypt.rb`を使用して作成。
 
 ### /sources/\*/dest/lemmy/community_id
 - 投稿先のコミュニティID。
@@ -27,7 +27,11 @@
 ## 設定例
 ```yaml
 sources:
-  - dest:
+  - source:
+      text: |
+        あなたが元気になったらどうするの？
+        あなたはわたし達を、地球を二度と苦しめないの？
+    dest:
       lemmy:
         host: lemmy.example.com
         user_id: pooza@b-shock.org
