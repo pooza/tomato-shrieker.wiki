@@ -20,6 +20,10 @@
 - 調べる方法は用意されていない様なので、LemmyのWebUIで調べる。
   - 対象コミュニティで「投稿を作成」ボタンを押下。その画面のURLの `community_id` 値がコミュニティID。
 
+### /lemmy/urls/api
+- Lemmy API、WebSocketのエンドポイントを指定。デフォルトは `/api/v3/ws` 。
+- 通常変更の必要はないが、Lemmyのバージョンが上がって[[LemmyShrieker]]が動作しなくなったりした時に使用。
+
 ## 設定例
 ```yaml
 sources:
