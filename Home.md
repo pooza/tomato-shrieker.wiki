@@ -1,7 +1,5 @@
 # tomato-shrieker
 
-__少しだけ内容が古くなっています。お正月にでも更新します。__
-
 - 会話をしない単純なつぶやきボットを作成するツールです。
 - 投稿のソース・投稿先・スケジュールの3要素を組み合わせて、定義ファイル（YAML形式）に記述します。
 - 定義ファイルに複数のボットを定義し、まとめて管理することが出来ます。
@@ -27,6 +25,8 @@ __少しだけ内容が古くなっています。お正月にでも更新しま
   - [[マルチエントリ]]
 - [[Googleニュースソース]] Googleニュースの新着エントリー
 - [[ツイートタイムラインソース]] Twitterタイムラインの新着ツイート
+- [[IcalendarSource]] iCalendar形式のカレンダー 🆕
+- [[YouTubeChannelSource]] YouTube特定チャンネルの新着動画 🆕
 
 ### スケジュール
 
@@ -40,7 +40,7 @@ __少しだけ内容が古くなっています。お正月にでも更新しま
 - [[MisskeyShrieker]] Misskey API
 - [[WebhookShrieker]] Slack Incoming Webhooks互換webhook
 - [[LineShrieker]] LINE API
-- [[LemmyShrieker]] Lemmy API
+- [[PieFedShrieker]] PieFed API 🆕
 
 ### その他
 - [[暗号化]]

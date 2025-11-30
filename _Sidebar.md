@@ -33,7 +33,6 @@
 - [[MisskeyShrieker]]
 - [[WebhookShrieker]]
 - [[LineShrieker]]
-- [[LemmyShrieker]]
 
 ### その他
 - [[暗号化]]
