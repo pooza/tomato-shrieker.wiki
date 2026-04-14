@@ -1,62 +1,41 @@
-# YouTubeChannelSource
-
-🆕 v3.9.0で追加
-
 ## 概要
 
-YouTube特定チャンネルの新着動画を通知します。
+YouTubeの特定チャンネルの新着動画を通知します。
+
+内部的には[[フィードソース]]の一種で、チャンネルの RSS フィード (`https://www.youtube.com/feeds/videos.xml?channel_id=...`) を読み込んでいます。[[キーワード]]・`keep/years` 等、フィードソースの設定項目はほぼそのまま利用可能です。
+
+## 設定項目
+
+### /sources/\*/source/youtube/channel/id
+
+- YouTubeチャンネルのID（`UC` で始まる文字列）。
+- 例: `https://www.youtube.com/channel/UCxxxxxxxxxxxx` の `UCxxxxxxxxxxxx` 部分。
+
+### /sources/\*/source/youtube/channel/url
+
+- `/source/youtube/channel/id` の代わりにチャンネルページのURLを直接指定することもできます。`@ハンドル` 形式のURLも解釈可能。
+- `id` と `url` はどちらか片方だけ指定します。両方ある場合は `url` が優先されます。
+
+### /sources/\*/source/keyword / negative_keyword
+
+- [[キーワード]]参照。動画タイトルや概要でのフィルタリングに使用。
 
 ## 設定例
 
 ```yaml
-bots:
-  - bot_name: youtube_notifier
+sources:
+  - id: dai-no-daibouken
     source:
-      type: youtube_channel
-      youtube_channel:
-        channel_id: UCXxxxxxxxxxxxxxx  # YouTubeチャンネルID
-        keyword: ダイの大冒険  # オプション: 特定キーワードを含む動画のみ
-    dest:
-      type: mastodon
-      mastodon:
-        url: https://mastodon.example.com/
-        access_token: your_token
+      youtube:
+        channel:
+          url: https://www.youtube.com/@saikyojump
+      keyword: ダイの大冒険
     schedule:
-      every: 30m  # 30分ごとにチェック
-```
-
-## 設定項目
-
-### /source/youtube_channel/channel_id
-- YouTubeチャンネルのID
-- 必須
-- チャンネルページのURLから確認できます
-  - 例: `https://www.youtube.com/channel/UCXxxxxxxxxxxxxxx` の `UCXxxxxxxxxxxxxxx` 部分
-
-### /source/youtube_channel/keyword
-- 特定のキーワードを含む動画のみを対象にする
-- オプション
-- 複数のキーワードを指定したい場合は、正規表現も使用可能
-
-## チャンネルIDの調べ方
-
-1. YouTubeでチャンネルページを開く
-2. URLを確認:
-   - 新形式: `https://www.youtube.com/@チャンネル名` の場合、ページのソースから`channel_id`を探す
-   - 旧形式: `https://www.youtube.com/channel/UCxxxxxx` の場合、そのまま使用
-
-3. または、[YouTube Channel ID Finder](https://www.google.com/search?q=youtube+channel+id+finder)などのツールを使用
-
-## 使用例
-
-最強ジャンプチャンネルの、ダイの大冒険関連動画を通知:
-
-```yaml
-source:
-  type: youtube_channel
-  youtube_channel:
-    channel_id: UCxxxxxxxxxxxx  # 最強ジャンプのチャンネルID
-    keyword: ダイの大冒険
+      every: 30m
+    dest:
+      mastodon:
+        url: https://mstdn.example.com/
+        token: your_token
 ```
 
 ## 関連項目

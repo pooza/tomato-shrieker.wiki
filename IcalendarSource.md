@@ -1,59 +1,65 @@
-# IcalendarSource
-
-🆕 v3.9.0で追加
-
 ## 概要
 
-iCalendar形式のカレンダー（Googleカレンダー、iCloudカレンダーなど）からイベント情報を取得し、投稿します。
-
-## 設定例
-
-### Googleカレンダーの例
-
-```yaml
-bots:
-  - bot_name: calendar_notifier
-    source:
-      type: icalendar
-      icalendar:
-        url: https://calendar.google.com/calendar/ical/your_calendar_id/public/basic.ics
-        keyword: イベント  # オプション: 特定キーワードを含むイベントのみ
-    dest:
-      type: misskey
-      misskey:
-        url: https://misskey.example.com/
-        access_token: your_token
-    schedule:
-      every: 5m  # 5分ごとにチェック
-```
-
-## 機能
-
-- 5分ごとに、5分以内に開始するイベントを通知（v3.9.0以降）
-- イベントの日時に応じて、適切な文言で通知：
-  - 直前（5分以内）: 「！このあとすぐ！」
-  - 当日: 「！本日！」  
-  - それ以外: 「○日前」（v3.9.3以降）
+iCalendar形式のカレンダー（Googleカレンダー、iCloudカレンダーなど）から予定を取得し、開始前・当日・数日前などのタイミングで投稿します。
 
 ## 設定項目
 
-### /source/icalendar/url
-- iCalendar形式のカレンダーURL（.ics）
-- 必須
-- Googleカレンダーの場合: カレンダー設定の「非公開アドレス」から取得
+### /sources/\*/source/calendar
 
-### /source/icalendar/keyword
-- 特定のキーワードを含むイベントのみを対象にする
-- オプション
+- iCalendar形式のカレンダーURL (.ics)。
+- Googleカレンダーの場合は「設定と共有」→「カレンダーの統合」の「非公開URL (iCal形式)」から取得できます。
+- `/source/ical` でも可。
 
-## 通知タイミングの変更履歴
+### /sources/\*/source/keyword / negative_keyword
 
-- v3.9.0: 5分以内に開始するイベントを通知する機能を実装
-- v3.9.1: 直前通知の文言を「！本日！」から「！このあとすぐ！」へ変更
-- v3.9.2: 「本日」でも「このあとすぐ」でもない場合は「予定」と出力
-- v3.9.3: 「！本日！」ではない場合は、「○日前」と出力
+- [[キーワード]]参照。タイトル・本文に対する絞り込み。
+
+### /sources/\*/source/days
+
+- 何日前から投稿対象にするかを整数で指定。デフォルトは `3`。
+- 例: `3` の場合、開始日の3日前から当日までの間、毎日1回投稿されます。
+
+### /sources/\*/source/google
+
+- Google カレンダー特有の補正（終日予定の終了日ずれ、Google Meet のリンク除去、場所のカンマ以降削除）を行うかどうか。
+- 省略時は URL のホストに `google` が含まれていれば自動で有効になります。
+
+### /sources/\*/schedule/remind/enable
+
+- `true` にすると、開始直前のリマインド投稿を有効にします。デフォルトは `false`。
+- 有効な場合、通常のスケジュール投稿とは別に、開始 N 分前にもう1度投稿します。
+
+### /sources/\*/schedule/remind/minutes
+
+- リマインド投稿の対象とする「開始まで残り何分以内か」を指定。デフォルトは `5`。
+- この値を周期として Rufus ジョブが走り、該当する予定があれば `remind: true` 付きのテンプレートで投稿されます。
+
+### /sources/\*/dest/template
+
+- 既定のテンプレートは `calendar`。`/dest/template` で上書きできます。
+- テンプレートから `remind` 変数を参照することで、通常投稿とリマインド投稿を書き分けられます。
+
+## 設定例
+
+```yaml
+sources:
+  - id: my-schedule
+    source:
+      calendar: https://calendar.google.com/calendar/ical/your_calendar_id/public/basic.ics
+      days: 3
+    schedule:
+      every: 1d
+      remind:
+        enable: true
+        minutes: 5
+    dest:
+      misskey:
+        url: https://misskey.example.com/
+        token: your_token
+```
 
 ## 関連項目
 
 - [[フィードソース]]
 - [[Googleニュースソース]]
+- [[YouTubeChannelSource]]

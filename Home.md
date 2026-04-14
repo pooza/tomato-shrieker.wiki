@@ -23,11 +23,9 @@
 - [[テキストソース]] 定型文
 - [[コマンドソース]] コマンドの実行結果（標準出力）
 - [[フィードソース]] RSS/Atomフィードの新着エントリー
-  - [[マルチエントリ]]
 - [[Googleニュースソース]] Googleニュースの新着エントリー
-- [[ツイートタイムラインソース]] Twitterタイムラインの新着ツイート
-- [[IcalendarSource]] iCalendar形式のカレンダー 🆕
-- [[YouTubeChannelSource]] YouTube特定チャンネルの新着動画 🆕
+- [[IcalendarSource]] iCalendar形式のカレンダー
+- [[YouTubeChannelSource]] YouTube特定チャンネルの新着動画
 
 ### スケジュール
 
@@ -41,7 +39,8 @@
 - [[MisskeyShrieker]] Misskey API
 - [[WebhookShrieker]] Slack Incoming Webhooks互換webhook
 - [[LineShrieker]] LINE API
-- [[PieFedShrieker]] PieFed API 🆕
+- [[PieFedShrieker]] PieFed API
+- [[NostrShrieker]] Nostr
 
 ### その他
 - [[暗号化]]

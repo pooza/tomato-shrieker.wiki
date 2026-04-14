@@ -18,9 +18,9 @@
 - [[テキストソース]]
 - [[コマンドソース]]
 - [[フィードソース]]
-  - [[マルチエントリ]]
 - [[Googleニュースソース]]
-- [[ツイートタイムラインソース]]
+- [[IcalendarSource]]
+- [[YouTubeChannelSource]]
 
 ### スケジュール
 
@@ -34,6 +34,8 @@
 - [[MisskeyShrieker]]
 - [[WebhookShrieker]]
 - [[LineShrieker]]
+- [[PieFedShrieker]]
+- [[NostrShrieker]]
 
 ### その他
 - [[暗号化]]

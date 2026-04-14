@@ -1,57 +1,57 @@
-# PieFedShrieker
-
-🆕 v3.9.1で追加
-
 ## 概要
 
-PieFed APIを使用して投稿を行います。LemmyShriekerの後継として実装されました。
+- [PieFed](https://piefed.social) の API でコミュニティ投稿を行います。
+- v3.9 で追加された LemmyShrieker の後継で、4.0 では [ginseng-piefed](https://github.com/pooza/ginseng-piefed) gem 経由での実装に統一されています。
+
+## 設定項目
+
+### /sources/\*/dest/piefed/url
+
+- PieFed インスタンスのURL。
+- `/dest/piefed/host` にホスト名だけを書くこともできます（内部で `https://<host>` に変換されます）。
+
+### /sources/\*/dest/piefed/user / user_id
+
+- 投稿主となる PieFed ユーザー名。
+- 旧バージョンとの互換のため `user_id` でも受け付けます。
+
+### /sources/\*/dest/piefed/password
+
+- 投稿主ユーザーのパスワード。
+- [[暗号化]]で暗号化した文字列を指定できます。
+
+### /sources/\*/dest/piefed/community_id
+
+- 投稿先コミュニティのID（整数）。
+- PieFed の API で対象コミュニティの情報を引いた際の `id` フィールドを指定します。
+
+### /sources/\*/dest/piefed/template
+
+- PieFed 固有のテンプレートを使いたい場合に指定。
+- 省略時はソース全体の `/dest/template` がそのまま使われます。
 
 ## 設定例
 
 ```yaml
-bots:
-  - bot_name: piefed_bot
-    source:
-      type: text
-      text: "Hello from tomato-shrieker!"
+sources:
+  - source:
+      feed: https://blog.example.com/feed
+    schedule:
+      every: 30m
     dest:
-      type: piefed
       piefed:
         url: https://piefed.social
-        api_version: alpha  # 既定値はalpha、通常は変更不要
-        access_token: your_access_token_here
-        community_name: your_community
-    schedule:
-      every: 1h
+        user: your_bot_account
+        password: !crypt 暗号化済みパスワード
+        community_id: 42
 ```
-
-## 設定項目
-
-### /dest/piefed/url
-- PieFedインスタンスのURL
-- 必須
-
-### /dest/piefed/api_version
-- PieFedのAPIバージョン
-- デフォルトは`alpha`
-- 通常は変更不要
-
-### /dest/piefed/access_token
-- PieFedのアクセストークン
-- 必須
-
-### /dest/piefed/community_name
-- 投稿先のコミュニティ名
-- 必須
 
 ## LemmyShriekerからの移行
 
-v3.9.0でLemmyShriekerは廃止されました。PieFedShriekerへの移行を推奨します。
-
-設定ファイルの`type: lemmy`を`type: piefed`に変更し、
-`/dest/lemmy`を`/dest/piefed`に置き換えることで、同様の機能を利用できます。
+3.9 系で LemmyShrieker は廃止され、PieFedShrieker に置き換えられました。設定ファイル内の `/dest/lemmy/*` は `/dest/piefed/*` に書き換えてください。
 
 ## 関連項目
 
 - [[MastodonShrieker]]
 - [[MisskeyShrieker]]
+- [[暗号化]]
