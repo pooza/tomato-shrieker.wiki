@@ -9,6 +9,9 @@
 - 拙作[モロヘイヤ](https://github.com/pooza/mulukhiya-toot-proxy)がインストールされたFediverseインスタンス。
 - [tsunagal/matrix-webhook](https://github.com/tsunagal/matrix-webhook) が置かれた Matrix ホームサーバー（4.7.0〜。後述の `type: tsunagal`）
 
+> [!IMPORTANT]
+> **4.14.0 から、投稿はリダイレクトを追いません。webhook の URL は、リダイレクトしない最終的な URL（`https://`）を書いてください。**webhook が 3xx を返すと、その配信は `Ginseng::GatewayError: Bad response 301`（など）で失敗します。4.13.0 までは 301 / 302 を追って GET に化け、本文が落ちたまま「成功」と数えていました。転送先の調べ方は[[監視]]の「`Bad response 3xx` の読み方」を参照。`bin/shrieker source validate` は `http://` の webhook を WARN します。
+
 ## 設定項目
 
 ### /sources/\*/dest/hooks

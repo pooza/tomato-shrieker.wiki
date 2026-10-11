@@ -3,6 +3,9 @@
 - LINEアカウントにPOSTを行う。
 - [公式ドキュメント](https://developers.line.biz/ja/docs/)も参照。
 
+> [!NOTE]
+> 4.14.0 から、投稿はリダイレクトを追いません（LINE の API は通常リダイレクトを返さないので、設定の変更は不要です）。
+
 ## 設定項目
 
 ### /sources/\*/dest/line/user_id

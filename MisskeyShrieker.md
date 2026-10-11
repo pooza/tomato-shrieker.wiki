@@ -7,6 +7,7 @@
 ### /sources/\*/dest/misskey/url
 - Misskey（又は互換インスタンス）のルートURLを指定。
 - **リダイレクトしない最終的な URL（`https://`）を書くこと。**4.11.0 から、トークンを持つ要求はリダイレクトを追わず、3xx はエラーになる（トークンを別ホストへ送らないため）。`http://` を書いて https へリダイレクトさせている場合、投稿がすべて失敗する。
+- 4.14.0 から、`bin/shrieker source validate` が `http://` の URL に WARN を出します。
 
 ### /sources/\*/dest/misskey/token
 - Misskeyのアクセストークンを指定。
