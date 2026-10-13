@@ -8,7 +8,8 @@
 ### /dest/piefed/host
 
 - PieFed インスタンスの**ホスト名だけ**を書きます（例: `piefed.social`）。接続先は常に `https://<host>` です。
-- ⚠ `https://` やポート・パスを付けると動きません。`url` というキーもありません。
+- ⚠ `https://` やポート・パスを付けると動きません。`url` というキーもありません。4.16.0 から、`bin/shrieker source validate` が NG にします。
+- 日本語などのドメインは punycode（`xn--…`）で書きます。
 
 ### /dest/piefed/user_id
 
@@ -24,6 +25,11 @@
 
 - 投稿先コミュニティのID（整数）。
 - PieFed の API で対象コミュニティの情報を引いた際の `id` フィールドを指定します。
+
+### /dest/piefed/api_version
+
+- この宛先だけ、PieFed の API の版を変えるときに指定します（英数字と `.` `_` `-`）。
+- 省略時は `config/local.yaml` の `/piefed/api/version`（既定は `alpha`）。ふつうは書く必要はありません。
 
 ### /dest/piefed/template
 

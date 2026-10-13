@@ -8,6 +8,7 @@
 
 ### /source/news/phrase
 - Googleニュースで検索を行うフレーズ。
+- 4.16.0 から、空文字・空白だけの値は `bin/shrieker source validate` が NG にします。
 
 ### /source/news/url
 - `phrase` の代わりに、Googleニュースの検索結果RSSのURLを直接指定することもできます。
@@ -21,6 +22,7 @@
 - [google-news-rss-cleaner](https://github.com/pooza/google-news-rss-cleaner) など、Googleニュースの中間URL (`https://news.google.com/...`) を元記事URLに解決するプロキシのURLを指定。
 - 設定するとフィードのフェッチ先がプロキシに切り替わり、エントリが元記事URLで得られるようになります。
 - アプリ全体のデフォルトは `/google/news/cleaner/url` で指定でき、ソース単位で上書き可能です。
+- **どちらも書かなければ、Googleニュースの RSS を直接読みます**（エントリの URL は Googleニュースの中間 URL になります）。⚠ 4.15.0 までは、どちらも書いていないとソースを作れませんでした（4.16.0 で修正）。
 - `phrase` 指定時のみ有効。`url` 指定ソースには効きません。
 
 ## 設定例
