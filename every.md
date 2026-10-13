@@ -4,20 +4,20 @@
 
 ## 設定項目
 
-### /sources/\*/schedule/every
+### /schedule/every
 - 実行の周期。`1h`（1時間ごと） `1d`（1日ごと）等々。
 - 指定方法は、[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。
 
 ## 設定例
 ```yaml
-sources:
-  - source:
-      text: |
-        こころをこめて
-        わたしは唄おう
-    schedule:
-      every: 1h
-    dest:
-      hooks:
-        - https://mstdn.example.com/mulukhiya/webhook/xxxxx
+# config/sources/example.yaml
+source:
+  text: |
+    こころをこめて
+    わたしは唄おう
+schedule:
+  every: 1h
+dest:
+  hooks:
+    - https://mstdn.example.com/mulukhiya/webhook/xxxxx
 ```

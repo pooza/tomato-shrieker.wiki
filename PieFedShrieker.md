@@ -5,27 +5,27 @@
 
 ## 設定項目
 
-### /sources/\*/dest/piefed/url
+### /dest/piefed/host
 
-- PieFed インスタンスのURL。
-- `/dest/piefed/host` にホスト名だけを書くこともできます（内部で `https://<host>` に変換されます）。
+- PieFed インスタンスの**ホスト名だけ**を書きます（例: `piefed.social`）。接続先は常に `https://<host>` です。
+- ⚠ `https://` やポート・パスを付けると動きません。`url` というキーもありません。
 
-### /sources/\*/dest/piefed/user / user_id
+### /dest/piefed/user_id
 
 - 投稿主となる PieFed ユーザー名。
-- 旧バージョンとの互換のため `user_id` でも受け付けます。
+- ⚠ `user` というキーはありません。
 
-### /sources/\*/dest/piefed/password
+### /dest/piefed/password
 
 - 投稿主ユーザーのパスワード。
 - [[暗号化]]で暗号化した文字列を指定できます。
 
-### /sources/\*/dest/piefed/community_id
+### /dest/piefed/community_id
 
 - 投稿先コミュニティのID（整数）。
 - PieFed の API で対象コミュニティの情報を引いた際の `id` フィールドを指定します。
 
-### /sources/\*/dest/piefed/template
+### /dest/piefed/template
 
 - PieFed 固有のテンプレートを使いたい場合に指定。
 - 省略時はソース全体の `/dest/template` がそのまま使われます。
@@ -56,17 +56,17 @@ piefed:
 ## 設定例
 
 ```yaml
-sources:
-  - source:
-      feed: https://blog.example.com/feed
-    schedule:
-      every: 30m
-    dest:
-      piefed:
-        url: https://piefed.social
-        user: your_bot_account
-        password: !crypt 暗号化済みパスワード
-        community_id: 42
+# config/sources/example.yaml
+source:
+  feed: https://blog.example.com/feed
+schedule:
+  every: 30m
+dest:
+  piefed:
+    host: piefed.social
+    user_id: your_bot_account
+    password: !crypt 暗号化済みパスワード
+    community_id: 42
 ```
 
 ## LemmyShriekerからの移行

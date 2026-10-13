@@ -14,7 +14,7 @@
 
 ## 設定項目
 
-### /sources/\*/dest/hooks
+### /dest/hooks
 - webhookのURLを配列で指定。
 - 各要素は **URL 文字列**か**オブジェクト**のどちらでも書けます。
 
@@ -30,20 +30,20 @@
 
 ## 設定例
 ```yaml
-sources:
-  - source:
-      text: |
-        高くかざしたHOLY SWORD
-        また明日を切り拓いていく
-    schedule:
-      at: '2020/5/18 18:00'
-    dest:
-      hooks:
-        - https://mstdn.example.com/mulukhiya/webhook/xxxxx
-        - https://discordapp.com/api/webhooks/xxxxx/xxxxx/slack
-        - url: https://synapse.example.com/webhook
-          type: tsunagal
-          channel: '#news:synapse.example.com'
+# config/sources/example.yaml
+source:
+  text: |
+    高くかざしたHOLY SWORD
+    また明日を切り拓いていく
+schedule:
+  at: '2020/5/18 18:00'
+dest:
+  hooks:
+    - https://mstdn.example.com/mulukhiya/webhook/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/xxxxx/slack
+    - url: https://synapse.example.com/webhook
+      type: tsunagal
+      channel: '#news:synapse.example.com'
 ```
 
 ## Matrix（matrix-webhook）宛の指定 — `type: tsunagal`（4.7.0〜）

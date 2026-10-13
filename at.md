@@ -4,20 +4,20 @@
 
 ## 設定項目
 
-### /sources/\*/schedule/at
+### /schedule/at
 - ソースの解釈を行う時刻。サーバのローカルタイムで。
 - 指定方法は、[rufus-scheduler](https://github.com/jmettraux/rufus-scheduler)に準じる。
 
 ## 設定例
 ```yaml
-sources:
-  - source:
-      text: |
-        みんなは光る宝石
-        輝くいのちそのもの
-    schedule:
-      at: '2020/5/18 18:00'
-    dest:
-      hooks:
-        - https://mstdn.example.com/mulukhiya/webhook/xxxxx
+# config/sources/example.yaml
+source:
+  text: |
+    みんなは光る宝石
+    輝くいのちそのもの
+schedule:
+  at: '2020/5/18 18:00'
+dest:
+  hooks:
+    - https://mstdn.example.com/mulukhiya/webhook/xxxxx
 ```
