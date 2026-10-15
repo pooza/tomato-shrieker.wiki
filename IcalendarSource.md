@@ -43,6 +43,7 @@ iCalendar形式のカレンダー（Googleカレンダー、iCloudカレンダ�
 ### /dest/template
 
 - 既定のテンプレートは `calendar`。`/dest/template` で上書きできます。
+- 命日など、予定の告知でない記念日には `anniversary` が使えます（4.16.1〜）。「❗️本日❗️」などの見出しと日付の行を付けず、「4月9日は、〈予定の題名〉。」と説明（DESCRIPTION）だけを投稿します。
 - テンプレートから `remind` 変数を参照することで、通常投稿とリマインド投稿を書き分けられます。
 
 ### /schedule/cron
