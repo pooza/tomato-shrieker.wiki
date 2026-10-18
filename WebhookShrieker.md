@@ -1,6 +1,6 @@
 ## 概要
 
-- Slack Incoming Webooks互換webhookにPOSTを行う。
+- Slack Incoming Webhooks互換webhookにPOSTを行う。
 
 ## 互換性のあるwebhookの例
 - Slack
