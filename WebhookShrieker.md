@@ -46,6 +46,10 @@ dest:
       channel: '#news:synapse.example.com'
 ```
 
+## /dest/spoiler_text
+
+- 投稿に付ける CW の文言。デフォルトは無し。受け取った側が対応していなければ無視されます。
+
 ## Matrix（matrix-webhook）宛の指定 — `type: tsunagal`（4.7.0〜）
 
 Matrix へ投稿する場合は、`type: tsunagal` を明示してください。

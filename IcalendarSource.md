@@ -68,7 +68,7 @@ source:
       - bin/anniv.rb
       - --ics
       - numbering_title
-    dir: /home/deploy/repos/dqdai-anniv
+    dir: /path/to/dqdai-anniv
     # env:            # 環境変数。資格情報はここへ
     #   API_KEY: xxxxx
   days: 3
@@ -125,7 +125,7 @@ monitor:
 source:
   ical:
     command: [bin/anniv.rb, --ics, character]
-    dir: /home/deploy/repos/dqdai-anniv
+    dir: /path/to/dqdai-anniv
   keyword: 誕生日
   days: 3
 dest:
@@ -139,7 +139,7 @@ dest:
 source:
   ical:
     command: [bin/anniv.rb, --ics, character]
-    dir: /home/deploy/repos/dqdai-anniv
+    dir: /path/to/dqdai-anniv
   keyword: 命日
   days: 0           # 当日だけ
 dest:

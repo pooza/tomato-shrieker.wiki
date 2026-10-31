@@ -1,7 +1,7 @@
 ## 概要
 
 - 各々のソースを見分ける一意な名前。[[コマンドラインツール]]の `bin/shrieker source …` や、[[監視]]の `/healthz/source/:id` で使います。
-- **ソース定義のファイル名が ID になります**（4.3.0〜）。`config/sources/good-text.yaml` に書いたソースの ID は `good-text` です。
+- **ソース定義のファイル名が ID になります。**`config/sources/good-text.yaml` に書いたソースの ID は `good-text` です。
   - ファイルの中に `id` は書きません。
   - 拡張子は `.yaml` / `.yml` のどちらでも読みます。同じ名前で両方を置かないでください。
 - ID に使えるのは英数字と `_` `.` `-` です。

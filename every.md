@@ -22,6 +22,6 @@ dest:
     - https://mstdn.example.com/mulukhiya/webhook/xxxxx
 ```
 
-## 失敗した実行のやり直し
+## 失敗した実行のやり直し（4.18.0〜）
 
-`/schedule/retry` で、1 件も配信できずに失敗した実行をあとでやり直せます（4.18.0〜）。書き方は[[cron]]を参照してください。
+`/schedule/retry` で、1 件も配信できずに失敗した実行をあとでやり直せます。書き方は[[cron]]を参照してください。

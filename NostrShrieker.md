@@ -2,7 +2,7 @@
 
 [Nostr](https://nostr.com/) に `kind: 1` (text note) として投稿します。リレーは設定ファイルの `/nostr/relays` に列挙したもの全てに送ります。
 
-**4.18.0 から、リレーが受理（NIP-20 の `OK`）を返したときだけ配信できたとみなします。**どれか 1 つのリレーが受理すれば成功、どのリレーも受理しなければ配信の失敗です。返事を待つのは `/nostr/publish/timeout/seconds`（既定 10 秒）まで。⚠ 4.17 までは送っただけで成功に数えていたので、リレーが受理していなくても[[監視]]は緑でした。⚠ 使っている nostr gem がリレーの TLS 証明書を検証しない問題があります（[#1740](https://github.com/pooza/tomato-shrieker/issues/1740)）。
+**リレーが受理（NIP-20 の `OK`）を返したときだけ配信できたとみなします。**どれか 1 つのリレーが受理すれば成功、どのリレーも受理しなければ配信の失敗です。返事を待つのは `/nostr/publish/timeout/seconds`（既定 10 秒）まで。⚠ 使っている nostr gem がリレーの TLS 証明書を検証しない問題があります（[#1740](https://github.com/pooza/tomato-shrieker/issues/1740)）。
 
 ## 設定項目
 

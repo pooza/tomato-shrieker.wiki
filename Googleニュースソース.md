@@ -38,12 +38,12 @@ dest:
   account:
     bot: true
   hooks:
-    - https://precure.ml/mulukhiya/webhook/xxxxx
+    - https://mstdn.example.com/mulukhiya/webhook/xxxxx
   tags:
     - サンクルミエール通信
   mulukhiya:
     enable: true
-    url: https://precure.ml/
+    url: https://mstdn.example.com/
     tagging:
       enable: true
 ```

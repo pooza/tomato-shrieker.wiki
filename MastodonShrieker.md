@@ -30,6 +30,14 @@
 - トゥート先サーバに拙作[モロヘイヤ](/pooza/mulukhiya-toot-proxy)がインストールされている場合、 `true` ならばそれを利用する様に。  
 - デフォルトは `false` 。モロヘイヤを通すなら `true` を指定。
 
+### /dest/visibility
+
+- 公開範囲。デフォルトは `public`。
+
+### /dest/spoiler_text
+
+- 投稿に付ける CW の文言。デフォルトは無し。
+
 ## 設定例
 ```yaml
 # config/sources/example.yaml
