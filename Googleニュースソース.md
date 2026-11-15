@@ -21,7 +21,7 @@
 ### /source/news/cleaner/url
 - [google-news-rss-cleaner](https://github.com/pooza/google-news-rss-cleaner) など、Googleニュースの中間URL (`https://news.google.com/...`) を元記事URLに解決するプロキシのURLを指定。
 - 設定するとフィードのフェッチ先がプロキシに切り替わり、エントリが元記事URLで得られるようになります。
-- アプリ全体のデフォルトは `/google/news/cleaner/url` で指定でき、ソース単位で上書き可能です。⚠ `/google/news` の下の綴りを誤る（`cleaner/uri` など）と黙って直接読みに倒れるので、`rake config:lint` が NG にします（4.20.0〜）。登録のたびにログへ `cleaner: true/false` が出ます。
+- アプリ全体のデフォルトは `/google/news/cleaner/url` で指定でき、ソース単位で上書き可能です。⚠ `/google/news` の下の綴りを誤る（`cleaner/uri` など）と黙って直接読みに倒れるので、`rake config:lint` が NG にします（4.20.0〜）。使わないなら `cleaner: null` とも書けます（4.21.0〜）。登録のたびにログへ `cleaner: true/false` が出ます。
 - **どちらも書かなければ、Googleニュースの RSS を直接読みます**（エントリの URL は Googleニュースの中間 URL になります）。⚠ 4.15.0 までは、どちらも書いていないとソースを作れませんでした（4.16.0 で修正）。
 - `phrase` 指定時のみ有効。`url` 指定ソースには効きません。
 
