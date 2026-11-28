@@ -29,7 +29,7 @@
 
 ### /dest/piefed/api_version
 
-- この宛先だけ、PieFed の API の版を変えるときに指定します（英数字と `.` `_` `-`）。
+- この宛先だけ、PieFed の API の版を変えるときに指定します（英数字と `.` `_` `-`。先頭に `.` は書けません。4.22.0 から `.` / `..` は `bin/shrieker source validate` が NG にします）。
 - 省略時は `config/local.yaml` の `/piefed/api/version`（既定は `alpha`）。ふつうは書く必要はありません。
 
 ### /dest/piefed/template

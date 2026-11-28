@@ -17,6 +17,8 @@
 - 類似タイトル記事の重複投稿抑止。デフォルトは `true` （有効）。
 - 直近48時間の投稿済みエントリに対して、タイトルのバイグラムJaccard類似度が 0.4 以上であれば投稿をスキップします。
 - Googleニュースは同じ話題を微妙に異なる見出しで複数回流してくることがあるため、既定で有効にしています。無効化したい場合のみ `false` を指定。
+- 4.22.0 から、**同じ取得で先に通した候補**とも比べます。同じ見出しが一度に何件も来ても 1 件になります（4.21.0 までは投稿済みのエントリとだけ比べていました）。
+- ⚠ **このソースとして読まれているときだけ効きます。**`/source/feed` にクリーナーの URL（`…/clean?q=…`）を直に書くと[[フィードソース]]になり、類似判定は掛かりません。`/source/news/phrase` と `/source/news/cleaner/url` で書いてください。
 
 ### /source/news/cleaner/url
 - [google-news-rss-cleaner](https://github.com/pooza/google-news-rss-cleaner) など、Googleニュースの中間URL (`https://news.google.com/...`) を元記事URLに解決するプロキシのURLを指定。
