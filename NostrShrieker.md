@@ -16,6 +16,7 @@
 
 - このソース専用のリレーURLを配列で指定したい場合に使います。
 - 省略時はアプリ全体の `/nostr/relays` が使われます。
+- 4.24.0 から、`ws://` / `wss://` で始まらない URL は `bin/shrieker source validate` が NG にします（アプリ全体の `/nostr/relays` は検査しません）。
 
 ### /nostr/relays
 
